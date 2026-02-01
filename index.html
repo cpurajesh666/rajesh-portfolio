@@ -116,7 +116,7 @@ footer {
     color: var(--muted);
 }
 
-/* Responsive */
+/* RESPONSIVE */
 @media (max-width: 768px) {
     .hero h1 { font-size: 2rem; }
     .btn { display: block; width: 100%; margin: 10px 0; text-align: center; }
@@ -143,12 +143,10 @@ footer {
 
     <a href="#projects" class="btn">View Projects</a>
 
-    <!-- Resume Download -->
     <a href="Rajesh-Rahangdale-Resume.pdf" class="btn" target="_blank" download>
         Download Resume
     </a>
 
-    <!-- Cover Letter Download -->
     <a href="Rajesh_Rahangdale_Cover_Letter.pdf" class="btn" target="_blank" download>
         Download Cover Letter
     </a>
@@ -159,7 +157,7 @@ footer {
 <section class="container">
     <h2 class="section-title">About Me</h2>
     <div class="card">
-        I am a Senior PHP Developer specializing in Laravel and CodeIgniter 4 with strong expertise in scalable backend architecture, REST API engineering, and database performance optimization. I have led development on large-scale systems, improved application performance, and mentored development teams while collaborating closely with product and design teams.
+        Senior PHP Developer specializing in Laravel and CodeIgniter 4 with strong expertise in scalable backend architecture, REST API engineering, and database performance optimization. Experienced in leading development for large-scale systems and mentoring teams.
     </div>
 </section>
 
@@ -199,7 +197,7 @@ function toggleTheme() {
 const cards = document.querySelectorAll('.card');
 const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
-        if (entry.isIntersecting)) {
+        if (entry.isIntersecting) {
             entry.target.classList.add('show');
         }
     });
